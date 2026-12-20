@@ -11,7 +11,7 @@
 <h2>2. The short version</h2>
 <ul>
 <li>The game reads only your active energy (calories) from Apple Health, with your permission, and uses it only to move your traveler in the game.</li>
-<li>Your health data is never sold, never shared, and never used for advertising or marketing. If you play online, one number per day — your total active calories that day — is sent to our server, only to keep the leaderboards fair. Nobody ever sees it.</li>
+<li>Your health data is never sold, never shared, and never used for advertising or marketing. If you play online, your total active calories for each day are sent to our server, to keep the leaderboards fair and inside your cloud save backup. Nobody else ever sees them.</li>
 <li>Online features are optional. You can play fully offline. If you go online, an anonymous account is made for you automatically: no email, no password, no real name.</li>
 <li>What other players can see is your game nickname, your avatar's look, and your game progress — never your real location, never your health data.</li>
 <li>The game never sends your GPS location, your contacts, your photos, or an advertising ID. There is no tracking and no third-party ads or analytics software.</li>
@@ -31,7 +31,7 @@
 <p>If you do not give permission, the game cannot read your active energy, and your traveler will not move. You can change this permission at any time in the iPhone Settings app, under Privacy &amp; Security → Health → Burn &amp; Roam.</p>
 <h2>4. Location</h2>
 <p>During setup, the game may ask for your location once ("When In Use") to suggest a starting town near you. This is optional. Your location is used once, on your iPhone, to make that suggestion. It is <b>not saved</b> and <b>not sent anywhere</b>.</p>
-<p>If you prefer, you can skip location and pick your starting town by hand. The game does not track your location while you play, and your GPS location is never sent to our server. The only "home" information online is the state or province of the hometown you picked in the game (see section 6).</p>
+<p>If you prefer, you can skip location and pick your starting town by hand. The game does not track your location while you play, and your GPS location is never sent to our server. Other players can see only the state or province of the hometown you picked in the game. The town itself is stored on our server only inside your private cloud save backup (see section 6).</p>
 <h2>5. Real weather on the road</h2>
 <p>The sky in the game shows the real weather where your traveler is on the route. To get it, the game asks the Norwegian Meteorological Institute (MET Norway) for the current weather at that spot.</p>
 <ul>
@@ -50,13 +50,17 @@
 <li>Your avatar's look (the settings that draw it, not photos)</li>
 <li>Your home state or province — the two-letter region of the hometown you picked in the game, shown to friends as "Home". Never the town, never GPS.</li>
 <li>Your game progress: how many cards you have and which ones, when you got your last card, your lap, your current game stop, your miles in the game, your level and milestones, and your ride</li>
-<li><b>One number per day: your total active calories that day</b> (and, once, a single total of the calories from before you went online). This is used only to keep the leaderboards fair. It is never shown to anyone, never shared, and never sold.</li>
+<li><b>One number per day: your total active calories that day</b> (and, once, a single total of the calories from before you went online). This is used to keep the leaderboards fair. It is never shown to anyone, never shared, and never sold.</li>
 <li>Friend requests, friendships, blocks, and reports (the reason is picked from a list)</li>
 <li>Which game stop or road leg your traveler is on, and when — game positions only, never real ones</li>
 <li>Your dog's name, breed and coat (the dog's name is shown to friends only)</li>
 <li>"Waves" you send other travelers (fixed greetings; there is no free text between players)</li>
 <li>Photo-with-friend invites (only the scene settings; the photos are drawn on each phone and are never uploaded)</li>
-<li>Full save backups of your game (compressed; only the latest 3 are kept)</li>
+<li>Full save backups of your game (compressed; only the latest 3 are kept). A backup is a copy of your whole game save, so it includes everything listed in section 8, such as your birth year, your hometown, and your daily active-calorie history. Only you can restore it; nobody else can see it.</li>
+<li>A one-time transfer code, if you make one to move your game to a new phone (stored encrypted, expires after 24 hours)</li>
+<li>If you allow notifications: a push token (so Apple can deliver friend notices to your iPhone) and your device's language</li>
+<li>A device check key from Apple's App Attest, which helps confirm that progress comes from the real game and not a modified copy</li>
+<li>Like most servers, ours keeps short technical logs of requests, including your IP address, for security and fixing problems</li>
 <li>A world feed of milestones, such as "X collected 100 cards", kept for 48 hours</li>
 </ul>
 <p><b>Who sees what:</b></p>
@@ -67,7 +71,7 @@
 <li>The world feed shows milestones with your nickname, such as "X collected 100 cards", to all online players for 48 hours.</li>
 <li>Your calorie numbers are never shown to anyone.</li>
 </ul>
-<p><b>What is never sent:</b> your GPS or any real location; Health details other than the daily active-calorie total (no steps, heart rate or workouts); your contacts; your photos; an advertising ID. There is no tracking, and the game contains no third-party ad or analytics software.</p>
+<p><b>What is never sent:</b> your GPS or any real location; Health details other than daily active-calorie totals (no steps, heart rate or workouts); your contacts; your photos; an advertising ID. There is no tracking, and the game contains no third-party ad or analytics software.</p>
 <p><b>Our service provider.</b> Our server database is hosted by Supabase, which processes this data for us under its own security and privacy commitments. The servers may be located outside your province or country, including in the United States, and the data may be accessible to authorities there under local law. Data travels over encrypted connections (HTTPS).</p>
 <p><b>How long it is kept.</b> Your online data is kept while your account exists, with these exceptions: your game-stop history is deleted after 14 days; the world feed is deleted after 48 hours; only the latest 3 save backups are kept.</p>
 <p><b>Deleting your account.</b> In Me → Settings → Account, <b>Delete account</b> deletes all server data for your account right away. The game on your phone keeps working offline, and your local save stays unless you delete it too.</p>
